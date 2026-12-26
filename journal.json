@@ -1,0 +1,1980 @@
+[
+ {
+  "date": "2026-11-18",
+  "top": {
+   "FR": [
+    {
+     "ticker": "VU.PA",
+     "score": 94.5,
+     "cours": 151.8
+    },
+    {
+     "ticker": "SW.PA",
+     "score": 92.6,
+     "cours": 61.1
+    },
+    {
+     "ticker": "DEC.PA",
+     "score": 90.7,
+     "cours": 27.02
+    },
+    {
+     "ticker": "AF.PA",
+     "score": 87.5,
+     "cours": 14.545
+    },
+    {
+     "ticker": "RUI.PA",
+     "score": 87.5,
+     "cours": 36.76
+    }
+   ],
+   "EU": [
+    {
+     "ticker": "WWIB.OL",
+     "score": 98.3,
+     "cours": 891.0
+    },
+    {
+     "ticker": "WWI.OL",
+     "score": 98.0,
+     "cours": 949.0
+    },
+    {
+     "ticker": "CY4.MI",
+     "score": 97.4,
+     "cours": 11.26
+    },
+    {
+     "ticker": "ADN1.DE",
+     "score": 97.1,
+     "cours": 76.7
+    },
+    {
+     "ticker": "HWG.L",
+     "score": 96.3,
+     "cours": 197.6
+    }
+   ],
+   "US": [
+    {
+     "ticker": "RSKD",
+     "score": 99.6,
+     "cours": 9.79
+    },
+    {
+     "ticker": "AZTA",
+     "score": 99.5,
+     "cours": 48.69
+    },
+    {
+     "ticker": "SBC",
+     "score": 99.5,
+     "cours": 6.27
+    },
+    {
+     "ticker": "PUBM",
+     "score": 99.0,
+     "cours": 20.67
+    },
+    {
+     "ticker": "FENC",
+     "score": 96.4,
+     "cours": 13.33
+    }
+   ]
+  }
+ },
+ {
+  "date": "2026-11-19",
+  "top": {
+   "FR": [
+    {
+     "ticker": "DEC.PA",
+     "score": 91.3,
+     "cours": 27.22
+    },
+    {
+     "ticker": "RUI.PA",
+     "score": 88.1,
+     "cours": 36.26
+    },
+    {
+     "ticker": "ITP.PA",
+     "score": 86.0,
+     "cours": 36.16
+    },
+    {
+     "ticker": "ODET.PA",
+     "score": 85.5,
+     "cours": 1020.0
+    },
+    {
+     "ticker": "SCR.PA",
+     "score": 83.7,
+     "cours": 35.02
+    }
+   ],
+   "EU": [
+    {
+     "ticker": "CY4.MI",
+     "score": 98.5,
+     "cours": 11.9
+    },
+    {
+     "ticker": "WWI.OL",
+     "score": 97.8,
+     "cours": 956.0
+    },
+    {
+     "ticker": "ADN1.DE",
+     "score": 97.7,
+     "cours": 76.5
+    },
+    {
+     "ticker": "HNSA.ST",
+     "score": 97.0,
+     "cours": 47.88
+    },
+    {
+     "ticker": "HWG.L",
+     "score": 96.5,
+     "cours": 197.6
+    }
+   ],
+   "US": [
+    {
+     "ticker": "RSKD",
+     "score": 99.6,
+     "cours": 9.79
+    },
+    {
+     "ticker": "SBC",
+     "score": 99.5,
+     "cours": 6.27
+    },
+    {
+     "ticker": "PUBM",
+     "score": 99.2,
+     "cours": 20.67
+    },
+    {
+     "ticker": "WWW",
+     "score": 98.0,
+     "cours": 24.99
+    },
+    {
+     "ticker": "FENC",
+     "score": 96.7,
+     "cours": 13.33
+    }
+   ]
+  }
+ },
+ {
+  "date": "2026-11-20",
+  "top": {
+   "FR": [
+    {
+     "ticker": "DEC.PA",
+     "score": 91.2,
+     "cours": 27.42
+    },
+    {
+     "ticker": "VU.PA",
+     "score": 90.3,
+     "cours": 146.0
+    },
+    {
+     "ticker": "AF.PA",
+     "score": 87.1,
+     "cours": 14.695
+    },
+    {
+     "ticker": "ITP.PA",
+     "score": 86.0,
+     "cours": 36.46
+    },
+    {
+     "ticker": "RUI.PA",
+     "score": 85.1,
+     "cours": 36.5
+    }
+   ],
+   "EU": [
+    {
+     "ticker": "CY4.MI",
+     "score": 98.9,
+     "cours": 12.38
+    },
+    {
+     "ticker": "WWIB.OL",
+     "score": 98.0,
+     "cours": 903.0
+    },
+    {
+     "ticker": "WWI.OL",
+     "score": 97.3,
+     "cours": 935.0
+    },
+    {
+     "ticker": "PCZ.DE",
+     "score": 96.4,
+     "cours": 9.81
+    },
+    {
+     "ticker": "YUBICO.ST",
+     "score": 96.0,
+     "cours": 184.0
+    }
+   ],
+   "US": [
+    {
+     "ticker": "BILL",
+     "score": 99.0,
+     "cours": 61.44
+    },
+    {
+     "ticker": "CTKB",
+     "score": 98.8,
+     "cours": 6.12
+    },
+    {
+     "ticker": "FENC",
+     "score": 96.9,
+     "cours": 13.09
+    },
+    {
+     "ticker": "POWW",
+     "score": 96.2,
+     "cours": 2.58
+    },
+    {
+     "ticker": "AZTA",
+     "score": 95.7,
+     "cours": 44.8
+    }
+   ]
+  }
+ },
+ {
+  "date": "2026-11-24",
+  "top": {
+   "FR": [
+    {
+     "ticker": "ALVDM.PA",
+     "score": 91.4,
+     "cours": 180.0
+    },
+    {
+     "ticker": "DEC.PA",
+     "score": 91.2,
+     "cours": 27.68
+    },
+    {
+     "ticker": "AF.PA",
+     "score": 86.9,
+     "cours": 14.815
+    },
+    {
+     "ticker": "ITP.PA",
+     "score": 86.0,
+     "cours": 36.92
+    },
+    {
+     "ticker": "VU.PA",
+     "score": 85.0,
+     "cours": 150.7
+    }
+   ],
+   "EU": [
+    {
+     "ticker": "CY4.MI",
+     "score": 98.8,
+     "cours": 12.46
+    },
+    {
+     "ticker": "WWIB.OL",
+     "score": 98.0,
+     "cours": 892.0
+    },
+    {
+     "ticker": "CTEC.L",
+     "score": 97.4,
+     "cours": 269.0
+    },
+    {
+     "ticker": "WWI.OL",
+     "score": 97.0,
+     "cours": 924.0
+    },
+    {
+     "ticker": "YUBICO.ST",
+     "score": 96.0,
+     "cours": 188.8
+    }
+   ],
+   "US": [
+    {
+     "ticker": "RSKD",
+     "score": 99.8,
+     "cours": 10.44
+    },
+    {
+     "ticker": "KNSA",
+     "score": 99.2,
+     "cours": 102.72
+    },
+    {
+     "ticker": "CTKB",
+     "score": 99.0,
+     "cours": 6.59
+    },
+    {
+     "ticker": "TGTX",
+     "score": 98.8,
+     "cours": 70.13
+    },
+    {
+     "ticker": "CBLL",
+     "score": 98.4,
+     "cours": 29.94
+    }
+   ]
+  }
+ },
+ {
+  "date": "2026-11-25",
+  "top": {
+   "FR": [
+    {
+     "ticker": "ALVDM.PA",
+     "score": 94.4,
+     "cours": 180.0
+    },
+    {
+     "ticker": "AF.PA",
+     "score": 94.2,
+     "cours": 14.52
+    },
+    {
+     "ticker": "DEC.PA",
+     "score": 91.0,
+     "cours": 27.66
+    },
+    {
+     "ticker": "ITP.PA",
+     "score": 86.0,
+     "cours": 36.84
+    },
+    {
+     "ticker": "VETO.PA",
+     "score": 85.0,
+     "cours": 89.9
+    }
+   ],
+   "EU": [
+    {
+     "ticker": "CY4.MI",
+     "score": 97.7,
+     "cours": 11.72
+    },
+    {
+     "ticker": "YUBICO.ST",
+     "score": 96.0,
+     "cours": 192.2
+    },
+    {
+     "ticker": "BME.L",
+     "score": 95.8,
+     "cours": 346.0
+    },
+    {
+     "ticker": "NOBA.ST",
+     "score": 95.7,
+     "cours": 98.8
+    },
+    {
+     "ticker": "C5H.IR",
+     "score": 94.9,
+     "cours": 2.815
+    }
+   ],
+   "US": [
+    {
+     "ticker": "RSKD",
+     "score": 99.7,
+     "cours": 10.16
+    },
+    {
+     "ticker": "CTKB",
+     "score": 98.7,
+     "cours": 6.4
+    },
+    {
+     "ticker": "TGTX",
+     "score": 98.7,
+     "cours": 68.37
+    },
+    {
+     "ticker": "CBLL",
+     "score": 98.5,
+     "cours": 29.44
+    },
+    {
+     "ticker": "POWW",
+     "score": 96.6,
+     "cours": 2.73
+    }
+   ]
+  }
+ },
+ {
+  "date": "2026-11-26",
+  "top": {
+   "FR": [
+    {
+     "ticker": "ALVDM.PA",
+     "score": 94.8,
+     "cours": 180.0
+    },
+    {
+     "ticker": "AF.PA",
+     "score": 93.5,
+     "cours": 14.265
+    },
+    {
+     "ticker": "RCO.PA",
+     "score": 92.3,
+     "cours": 58.15
+    },
+    {
+     "ticker": "ITP.PA",
+     "score": 89.9,
+     "cours": 37.0
+    },
+    {
+     "ticker": "VETO.PA",
+     "score": 88.4,
+     "cours": 87.9
+    }
+   ],
+   "EU": [
+    {
+     "ticker": "ADN1.DE",
+     "score": 98.4,
+     "cours": 82.4
+    },
+    {
+     "ticker": "BME.L",
+     "score": 95.8,
+     "cours": 343.8
+    },
+    {
+     "ticker": "MORLD.OL",
+     "score": 94.5,
+     "cours": 27.95
+    },
+    {
+     "ticker": "ASC.L",
+     "score": 94.4,
+     "cours": 480.5
+    },
+    {
+     "ticker": "C5H.IR",
+     "score": 94.2,
+     "cours": 2.795
+    }
+   ],
+   "US": [
+    {
+     "ticker": "RSKD",
+     "score": 99.7,
+     "cours": 10.16
+    },
+    {
+     "ticker": "CTKB",
+     "score": 98.7,
+     "cours": 6.4
+    },
+    {
+     "ticker": "TGTX",
+     "score": 98.7,
+     "cours": 68.37
+    },
+    {
+     "ticker": "CBLL",
+     "score": 98.5,
+     "cours": 29.44
+    },
+    {
+     "ticker": "POWW",
+     "score": 96.6,
+     "cours": 2.73
+    }
+   ]
+  }
+ },
+ {
+  "date": "2026-11-27",
+  "top": {
+   "FR": [
+    {
+     "ticker": "ALVDM.PA",
+     "score": 93.4,
+     "cours": 180.0
+    },
+    {
+     "ticker": "RCO.PA",
+     "score": 92.2,
+     "cours": 57.45
+    },
+    {
+     "ticker": "MF.PA",
+     "score": 90.8,
+     "cours": 89.0
+    },
+    {
+     "ticker": "VU.PA",
+     "score": 90.3,
+     "cours": 158.5
+    },
+    {
+     "ticker": "SCR.PA",
+     "score": 89.6,
+     "cours": 36.1
+    }
+   ],
+   "EU": [
+    {
+     "ticker": "ADN1.DE",
+     "score": 98.1,
+     "cours": 82.0
+    },
+    {
+     "ticker": "BME.L",
+     "score": 95.8,
+     "cours": 351.4
+    },
+    {
+     "ticker": "C5H.IR",
+     "score": 95.5,
+     "cours": 2.895
+    },
+    {
+     "ticker": "ASC.L",
+     "score": 94.5,
+     "cours": 487.0
+    },
+    {
+     "ticker": "CNE.L",
+     "score": 93.6,
+     "cours": 435.0
+    }
+   ],
+   "US": [
+    {
+     "ticker": "RSKD",
+     "score": 99.7,
+     "cours": 10.48
+    },
+    {
+     "ticker": "KSS",
+     "score": 99.6,
+     "cours": 27.77
+    },
+    {
+     "ticker": "DCBO",
+     "score": 99.3,
+     "cours": 32.86
+    },
+    {
+     "ticker": "TGTX",
+     "score": 98.9,
+     "cours": 69.46
+    },
+    {
+     "ticker": "AVPT",
+     "score": 98.5,
+     "cours": 17.73
+    }
+   ]
+  }
+ },
+ {
+  "date": "2026-12-01",
+  "top": {
+   "FR": [
+    {
+     "ticker": "RCO.PA",
+     "score": 99.4,
+     "cours": 58.15
+    },
+    {
+     "ticker": "QDT.PA",
+     "score": 91.5,
+     "cours": 14.86
+    },
+    {
+     "ticker": "ALVDM.PA",
+     "score": 90.3,
+     "cours": 180.0
+    },
+    {
+     "ticker": "SW.PA",
+     "score": 90.1,
+     "cours": 61.75
+    },
+    {
+     "ticker": "SCR.PA",
+     "score": 89.0,
+     "cours": 36.26
+    }
+   ],
+   "EU": [
+    {
+     "ticker": "SUS.ST",
+     "score": 99.4,
+     "cours": 65.9
+    },
+    {
+     "ticker": "NTG.CO",
+     "score": 98.9,
+     "cours": 333.0
+    },
+    {
+     "ticker": "GN.CO",
+     "score": 97.7,
+     "cours": 127.65
+    },
+    {
+     "ticker": "BILL.ST",
+     "score": 96.8,
+     "cours": 90.2
+    },
+    {
+     "ticker": "MILDEF.ST",
+     "score": 96.0,
+     "cours": 257.4
+    }
+   ],
+   "US": [
+    {
+     "ticker": "FOSL",
+     "score": 99.8,
+     "cours": 9.25
+    },
+    {
+     "ticker": "RSKD",
+     "score": 99.7,
+     "cours": 10.5
+    },
+    {
+     "ticker": "KSS",
+     "score": 99.5,
+     "cours": 27.73
+    },
+    {
+     "ticker": "SGHT",
+     "score": 99.5,
+     "cours": 11.34
+    },
+    {
+     "ticker": "LIND",
+     "score": 99.2,
+     "cours": 40.56
+    }
+   ]
+  }
+ },
+ {
+  "date": "2026-12-02",
+  "top": {
+   "FR": [
+    {
+     "ticker": "RCO.PA",
+     "score": 91.5,
+     "cours": 58.85
+    },
+    {
+     "ticker": "SW.PA",
+     "score": 89.5,
+     "cours": 62.15
+    },
+    {
+     "ticker": "SCR.PA",
+     "score": 88.9,
+     "cours": 36.56
+    },
+    {
+     "ticker": "ALVDM.PA",
+     "score": 88.7,
+     "cours": 180.0
+    },
+    {
+     "ticker": "AF.PA",
+     "score": 88.3,
+     "cours": 14.645
+    }
+   ],
+   "EU": [
+    {
+     "ticker": "NTG.CO",
+     "score": 98.4,
+     "cours": 331.0
+    },
+    {
+     "ticker": "GN.CO",
+     "score": 97.9,
+     "cours": 129.6
+    },
+    {
+     "ticker": "CRDA.L",
+     "score": 97.1,
+     "cours": 3962.0
+    },
+    {
+     "ticker": "MILDEF.ST",
+     "score": 96.7,
+     "cours": 273.0
+    },
+    {
+     "ticker": "VH2.DE",
+     "score": 96.6,
+     "cours": 82.9
+    }
+   ],
+   "US": [
+    {
+     "ticker": "FOSL",
+     "score": 99.8,
+     "cours": 9.755
+    },
+    {
+     "ticker": "DCBO",
+     "score": 99.5,
+     "cours": 34.085
+    },
+    {
+     "ticker": "LIND",
+     "score": 99.2,
+     "cours": 40.365
+    },
+    {
+     "ticker": "LAW",
+     "score": 99.0,
+     "cours": 6.62
+    },
+    {
+     "ticker": "DMAC",
+     "score": 98.9,
+     "cours": 9.75
+    }
+   ]
+  }
+ },
+ {
+  "date": "2026-12-03",
+  "top": {
+   "FR": [
+    {
+     "ticker": "RCO.PA",
+     "score": 98.9,
+     "cours": 58.2
+    },
+    {
+     "ticker": "ATE.PA",
+     "score": 93.3,
+     "cours": 88.3
+    },
+    {
+     "ticker": "SW.PA",
+     "score": 90.5,
+     "cours": 63.2
+    },
+    {
+     "ticker": "MF.PA",
+     "score": 90.3,
+     "cours": 89.95
+    },
+    {
+     "ticker": "MEDCL.PA",
+     "score": 90.1,
+     "cours": 29.72
+    }
+   ],
+   "EU": [
+    {
+     "ticker": "CY4.MI",
+     "score": 98.5,
+     "cours": 12.82
+    },
+    {
+     "ticker": "NTG.CO",
+     "score": 98.5,
+     "cours": 334.0
+    },
+    {
+     "ticker": "AMBEA.ST",
+     "score": 97.4,
+     "cours": 202.4
+    },
+    {
+     "ticker": "MILDEF.ST",
+     "score": 97.0,
+     "cours": 278.3
+    },
+    {
+     "ticker": "HNSA.ST",
+     "score": 96.5,
+     "cours": 51.4
+    }
+   ],
+   "US": [
+    {
+     "ticker": "FOSL",
+     "score": 99.8,
+     "cours": 9.47
+    },
+    {
+     "ticker": "AOUT",
+     "score": 99.6,
+     "cours": 20.58
+    },
+    {
+     "ticker": "SBC",
+     "score": 99.6,
+     "cours": 6.65
+    },
+    {
+     "ticker": "OBIO",
+     "score": 99.5,
+     "cours": 7.91
+    },
+    {
+     "ticker": "QLYS",
+     "score": 99.4,
+     "cours": 243.7
+    }
+   ]
+  }
+ },
+ {
+  "date": "2026-12-04",
+  "top": {
+   "FR": [
+    {
+     "ticker": "RCO.PA",
+     "score": 98.9,
+     "cours": 58.2
+    },
+    {
+     "ticker": "ATE.PA",
+     "score": 93.3,
+     "cours": 88.3
+    },
+    {
+     "ticker": "SW.PA",
+     "score": 90.5,
+     "cours": 63.2
+    },
+    {
+     "ticker": "MF.PA",
+     "score": 90.3,
+     "cours": 89.95
+    },
+    {
+     "ticker": "MEDCL.PA",
+     "score": 90.1,
+     "cours": 29.72
+    }
+   ],
+   "EU": [
+    {
+     "ticker": "CY4.MI",
+     "score": 98.6,
+     "cours": 12.82
+    },
+    {
+     "ticker": "NTG.CO",
+     "score": 98.5,
+     "cours": 334.0
+    },
+    {
+     "ticker": "AMBEA.ST",
+     "score": 97.4,
+     "cours": 202.4
+    },
+    {
+     "ticker": "MILDEF.ST",
+     "score": 97.0,
+     "cours": 278.3
+    },
+    {
+     "ticker": "HNSA.ST",
+     "score": 96.5,
+     "cours": 51.4
+    }
+   ],
+   "US": [
+    {
+     "ticker": "FOSL",
+     "score": 99.7,
+     "cours": 9.32
+    },
+    {
+     "ticker": "SBC",
+     "score": 99.5,
+     "cours": 6.62
+    },
+    {
+     "ticker": "DCBO",
+     "score": 99.4,
+     "cours": 33.97
+    },
+    {
+     "ticker": "QLYS",
+     "score": 99.3,
+     "cours": 243.81
+    },
+    {
+     "ticker": "LIND",
+     "score": 99.2,
+     "cours": 40.43
+    }
+   ]
+  }
+ },
+ {
+  "date": "2026-12-08",
+  "top": {
+   "FR": [
+    {
+     "ticker": "ATE.PA",
+     "score": 95.5,
+     "cours": 90.7
+    },
+    {
+     "ticker": "VETO.PA",
+     "score": 93.9,
+     "cours": 91.9
+    },
+    {
+     "ticker": "AF.PA",
+     "score": 91.9,
+     "cours": 14.725
+    },
+    {
+     "ticker": "RCO.PA",
+     "score": 91.7,
+     "cours": 59.85
+    },
+    {
+     "ticker": "MF.PA",
+     "score": 89.7,
+     "cours": 90.25
+    }
+   ],
+   "EU": [
+    {
+     "ticker": "CY4.MI",
+     "score": 98.7,
+     "cours": 13.2
+    },
+    {
+     "ticker": "NTG.CO",
+     "score": 98.5,
+     "cours": 331.5
+    },
+    {
+     "ticker": "MILDEF.ST",
+     "score": 96.7,
+     "cours": 274.6
+    },
+    {
+     "ticker": "NOBA.ST",
+     "score": 95.9,
+     "cours": 101.2
+    },
+    {
+     "ticker": "SAGA.L",
+     "score": 95.6,
+     "cours": 953.0
+    }
+   ],
+   "US": [
+    {
+     "ticker": "SGHT",
+     "score": 99.7,
+     "cours": 12.31
+    },
+    {
+     "ticker": "FOSL",
+     "score": 99.6,
+     "cours": 8.96
+    },
+    {
+     "ticker": "SBC",
+     "score": 99.5,
+     "cours": 6.56
+    },
+    {
+     "ticker": "DCBO",
+     "score": 99.4,
+     "cours": 34.42
+    },
+    {
+     "ticker": "LIND",
+     "score": 99.2,
+     "cours": 40.43
+    }
+   ]
+  }
+ },
+ {
+  "date": "2026-12-09",
+  "top": {
+   "FR": [
+    {
+     "ticker": "RCO.PA",
+     "score": 98.6,
+     "cours": 59.15
+    },
+    {
+     "ticker": "ATE.PA",
+     "score": 95.6,
+     "cours": 90.0
+    },
+    {
+     "ticker": "SOP.PA",
+     "score": 94.6,
+     "cours": 203.4
+    },
+    {
+     "ticker": "VETO.PA",
+     "score": 94.3,
+     "cours": 92.6
+    },
+    {
+     "ticker": "AF.PA",
+     "score": 90.3,
+     "cours": 14.665
+    }
+   ],
+   "EU": [
+    {
+     "ticker": "BPT.L",
+     "score": 99.4,
+     "cours": 416.2
+    },
+    {
+     "ticker": "CY4.MI",
+     "score": 98.5,
+     "cours": 13.34
+    },
+    {
+     "ticker": "NTG.CO",
+     "score": 98.3,
+     "cours": 332.5
+    },
+    {
+     "ticker": "NOBA.ST",
+     "score": 97.1,
+     "cours": 104.0
+    },
+    {
+     "ticker": "VITR.ST",
+     "score": 97.0,
+     "cours": 127.0
+    }
+   ],
+   "US": [
+    {
+     "ticker": "SGHT",
+     "score": 99.7,
+     "cours": 12.65
+    },
+    {
+     "ticker": "QLYS",
+     "score": 99.5,
+     "cours": 251.35
+    },
+    {
+     "ticker": "SBC",
+     "score": 99.5,
+     "cours": 6.53
+    },
+    {
+     "ticker": "OBIO",
+     "score": 99.4,
+     "cours": 8.41
+    },
+    {
+     "ticker": "PUBM",
+     "score": 99.2,
+     "cours": 23.15
+    }
+   ]
+  }
+ },
+ {
+  "date": "2026-12-10",
+  "top": {
+   "FR": [
+    {
+     "ticker": "RCO.PA",
+     "score": 95.3,
+     "cours": 59.95
+    },
+    {
+     "ticker": "ATE.PA",
+     "score": 94.9,
+     "cours": 89.4
+    },
+    {
+     "ticker": "QDT.PA",
+     "score": 94.2,
+     "cours": 15.72
+    },
+    {
+     "ticker": "AF.PA",
+     "score": 91.5,
+     "cours": 15.0
+    },
+    {
+     "ticker": "SW.PA",
+     "score": 90.9,
+     "cours": 64.2
+    }
+   ],
+   "EU": [
+    {
+     "ticker": "AMBEA.ST",
+     "score": 98.3,
+     "cours": 209.8
+    },
+    {
+     "ticker": "CLAS-B.ST",
+     "score": 97.7,
+     "cours": 550.5
+    },
+    {
+     "ticker": "VITR.ST",
+     "score": 97.7,
+     "cours": 125.6
+    },
+    {
+     "ticker": "YSN.DE",
+     "score": 96.9,
+     "cours": 250.5
+    },
+    {
+     "ticker": "CY4.MI",
+     "score": 96.4,
+     "cours": 13.16
+    }
+   ],
+   "US": [
+    {
+     "ticker": "SGHT",
+     "score": 99.7,
+     "cours": 12.57
+    },
+    {
+     "ticker": "SBC",
+     "score": 99.4,
+     "cours": 6.49
+    },
+    {
+     "ticker": "PUBM",
+     "score": 99.1,
+     "cours": 22.84
+    },
+    {
+     "ticker": "OBIO",
+     "score": 98.8,
+     "cours": 7.72
+    },
+    {
+     "ticker": "SMRT",
+     "score": 98.5,
+     "cours": 1.71
+    }
+   ]
+  }
+ },
+ {
+  "date": "2026-12-11",
+  "top": {
+   "FR": [
+    {
+     "ticker": "ATE.PA",
+     "score": 95.6,
+     "cours": 90.35
+    },
+    {
+     "ticker": "RCO.PA",
+     "score": 94.5,
+     "cours": 59.7
+    },
+    {
+     "ticker": "AF.PA",
+     "score": 90.5,
+     "cours": 16.245
+    },
+    {
+     "ticker": "QDT.PA",
+     "score": 90.2,
+     "cours": 14.98
+    },
+    {
+     "ticker": "SCR.PA",
+     "score": 89.4,
+     "cours": 36.96
+    }
+   ],
+   "EU": [
+    {
+     "ticker": "ADN1.DE",
+     "score": 99.2,
+     "cours": 83.2
+    },
+    {
+     "ticker": "JDW.L",
+     "score": 98.9,
+     "cours": 1046.0
+    },
+    {
+     "ticker": "CLAS-B.ST",
+     "score": 97.9,
+     "cours": 553.0
+    },
+    {
+     "ticker": "VITR.ST",
+     "score": 97.4,
+     "cours": 123.4
+    },
+    {
+     "ticker": "WWIB.OL",
+     "score": 96.7,
+     "cours": 915.0
+    }
+   ],
+   "US": [
+    {
+     "ticker": "PUBM",
+     "score": 99.2,
+     "cours": 22.76
+    },
+    {
+     "ticker": "PAYS",
+     "score": 96.3,
+     "cours": 13.57
+    },
+    {
+     "ticker": "SGHT",
+     "score": 95.8,
+     "cours": 13.09
+    },
+    {
+     "ticker": "DCBO",
+     "score": 95.5,
+     "cours": 34.27
+    },
+    {
+     "ticker": "OBIO",
+     "score": 95.5,
+     "cours": 8.5
+    }
+   ]
+  }
+ },
+ {
+  "date": "2026-12-15",
+  "top": {
+   "FR": [
+    {
+     "ticker": "QDT.PA",
+     "score": 93.6,
+     "cours": 15.28
+    },
+    {
+     "ticker": "ATE.PA",
+     "score": 91.7,
+     "cours": 90.9
+    },
+    {
+     "ticker": "AF.PA",
+     "score": 90.3,
+     "cours": 16.015
+    },
+    {
+     "ticker": "RCO.PA",
+     "score": 88.0,
+     "cours": 58.25
+    },
+    {
+     "ticker": "SW.PA",
+     "score": 86.5,
+     "cours": 64.4
+    }
+   ],
+   "EU": [
+    {
+     "ticker": "ADN1.DE",
+     "score": 99.6,
+     "cours": 89.8
+    },
+    {
+     "ticker": "JDW.L",
+     "score": 98.7,
+     "cours": 1039.0
+    },
+    {
+     "ticker": "FIA1S.HE",
+     "score": 95.7,
+     "cours": 6.135
+    },
+    {
+     "ticker": "ENRGY.BR",
+     "score": 95.4,
+     "cours": 24.25
+    },
+    {
+     "ticker": "GVS.MI",
+     "score": 94.9,
+     "cours": 6.48
+    }
+   ],
+   "US": [
+    {
+     "ticker": "SWIM",
+     "score": 98.9,
+     "cours": 9.08
+    },
+    {
+     "ticker": "RLAY",
+     "score": 97.8,
+     "cours": 22.92
+    },
+    {
+     "ticker": "RYTM",
+     "score": 97.8,
+     "cours": 127.195
+    },
+    {
+     "ticker": "LFST",
+     "score": 97.6,
+     "cours": 14.78
+    },
+    {
+     "ticker": "SWBI",
+     "score": 97.4,
+     "cours": 17.92
+    }
+   ]
+  }
+ },
+ {
+  "date": "2026-12-16",
+  "top": {
+   "FR": [
+    {
+     "ticker": "QDT.PA",
+     "score": 93.8,
+     "cours": 15.46
+    },
+    {
+     "ticker": "ATE.PA",
+     "score": 91.7,
+     "cours": 91.15
+    },
+    {
+     "ticker": "AF.PA",
+     "score": 90.0,
+     "cours": 16.015
+    },
+    {
+     "ticker": "RCO.PA",
+     "score": 88.0,
+     "cours": 58.25
+    },
+    {
+     "ticker": "SW.PA",
+     "score": 86.1,
+     "cours": 64.4
+    }
+   ],
+   "EU": [
+    {
+     "ticker": "ADN1.DE",
+     "score": 99.6,
+     "cours": 90.2
+    },
+    {
+     "ticker": "JDW.L",
+     "score": 98.8,
+     "cours": 1041.0
+    },
+    {
+     "ticker": "GXI.DE",
+     "score": 98.4,
+     "cours": 37.52
+    },
+    {
+     "ticker": "FIA1S.HE",
+     "score": 95.9,
+     "cours": 6.17
+    },
+    {
+     "ticker": "CHG.L",
+     "score": 95.1,
+     "cours": 630.5
+    }
+   ],
+   "US": [
+    {
+     "ticker": "CBLL",
+     "score": 98.5,
+     "cours": 31.18
+    },
+    {
+     "ticker": "ORKA",
+     "score": 98.3,
+     "cours": 121.75
+    },
+    {
+     "ticker": "LFST",
+     "score": 97.8,
+     "cours": 14.82
+    },
+    {
+     "ticker": "RYTM",
+     "score": 97.2,
+     "cours": 128.01
+    },
+    {
+     "ticker": "SLDE",
+     "score": 96.8,
+     "cours": 26.0
+    }
+   ]
+  }
+ },
+ {
+  "date": "2026-12-17",
+  "top": {
+   "FR": [
+    {
+     "ticker": "AF.PA",
+     "score": 97.1,
+     "cours": 15.635
+    },
+    {
+     "ticker": "ATE.PA",
+     "score": 91.9,
+     "cours": 91.85
+    },
+    {
+     "ticker": "QDT.PA",
+     "score": 89.5,
+     "cours": 15.18
+    },
+    {
+     "ticker": "SW.PA",
+     "score": 86.7,
+     "cours": 63.9
+    },
+    {
+     "ticker": "RUI.PA",
+     "score": 86.4,
+     "cours": 35.78
+    }
+   ],
+   "EU": [
+    {
+     "ticker": "YSN.DE",
+     "score": 98.9,
+     "cours": 276.5
+    },
+    {
+     "ticker": "FRAS.L",
+     "score": 98.1,
+     "cours": 1019.0
+    },
+    {
+     "ticker": "ADN1.DE",
+     "score": 95.7,
+     "cours": 89.4
+    },
+    {
+     "ticker": "FIA1S.HE",
+     "score": 95.4,
+     "cours": 6.03
+    },
+    {
+     "ticker": "HBH.DE",
+     "score": 95.1,
+     "cours": 95.3
+    }
+   ],
+   "US": [
+    {
+     "ticker": "CBLL",
+     "score": 98.5,
+     "cours": 31.18
+    },
+    {
+     "ticker": "ORKA",
+     "score": 98.3,
+     "cours": 121.75
+    },
+    {
+     "ticker": "LFST",
+     "score": 97.8,
+     "cours": 14.82
+    },
+    {
+     "ticker": "RYTM",
+     "score": 97.2,
+     "cours": 128.01
+    },
+    {
+     "ticker": "SLDE",
+     "score": 96.8,
+     "cours": 26.0
+    }
+   ]
+  }
+ },
+ {
+  "date": "2026-12-18",
+  "top": {
+   "FR": [
+    {
+     "ticker": "VU.PA",
+     "score": 98.1,
+     "cours": 153.5
+    },
+    {
+     "ticker": "AF.PA",
+     "score": 94.9,
+     "cours": 15.545
+    },
+    {
+     "ticker": "PLNW.PA",
+     "score": 91.4,
+     "cours": 25.65
+    },
+    {
+     "ticker": "RUI.PA",
+     "score": 91.2,
+     "cours": 36.16
+    },
+    {
+     "ticker": "QDT.PA",
+     "score": 90.1,
+     "cours": 15.66
+    }
+   ],
+   "EU": [
+    {
+     "ticker": "ADN1.DE",
+     "score": 99.7,
+     "cours": 90.3
+    },
+    {
+     "ticker": "JDW.L",
+     "score": 98.7,
+     "cours": 1042.0
+    },
+    {
+     "ticker": "GXI.DE",
+     "score": 98.6,
+     "cours": 37.62
+    },
+    {
+     "ticker": "FRAS.L",
+     "score": 97.8,
+     "cours": 1018.0
+    },
+    {
+     "ticker": "ONT.L",
+     "score": 95.4,
+     "cours": 228.4
+    }
+   ],
+   "US": [
+    {
+     "ticker": "ARDT",
+     "score": 99.5,
+     "cours": 17.96
+    },
+    {
+     "ticker": "OBIO",
+     "score": 99.5,
+     "cours": 9.01
+    },
+    {
+     "ticker": "ETON",
+     "score": 98.8,
+     "cours": 70.35
+    },
+    {
+     "ticker": "PLX",
+     "score": 98.5,
+     "cours": 3.67
+    },
+    {
+     "ticker": "CBLL",
+     "score": 98.4,
+     "cours": 31.36
+    }
+   ]
+  }
+ },
+ {
+  "date": "2026-12-21",
+  "top": {
+   "FR": [
+    {
+     "ticker": "QDT.PA",
+     "score": 94.3,
+     "cours": 16.04
+    },
+    {
+     "ticker": "PLNW.PA",
+     "score": 91.9,
+     "cours": 25.95
+    },
+    {
+     "ticker": "VU.PA",
+     "score": 91.1,
+     "cours": 166.5
+    },
+    {
+     "ticker": "RUI.PA",
+     "score": 90.4,
+     "cours": 36.38
+    },
+    {
+     "ticker": "SCR.PA",
+     "score": 89.9,
+     "cours": 38.12
+    }
+   ],
+   "EU": [
+    {
+     "ticker": "ADN1.DE",
+     "score": 99.7,
+     "cours": 91.9
+    },
+    {
+     "ticker": "VITR.ST",
+     "score": 98.5,
+     "cours": 130.2
+    },
+    {
+     "ticker": "GXI.DE",
+     "score": 98.4,
+     "cours": 37.72
+    },
+    {
+     "ticker": "JDW.L",
+     "score": 98.3,
+     "cours": 1041.0
+    },
+    {
+     "ticker": "FRAS.L",
+     "score": 97.6,
+     "cours": 1011.0
+    }
+   ],
+   "US": [
+    {
+     "ticker": "CDNA",
+     "score": 99.8,
+     "cours": 92.885
+    },
+    {
+     "ticker": "CRCT",
+     "score": 99.8,
+     "cours": 10.37
+    },
+    {
+     "ticker": "ARDT",
+     "score": 99.4,
+     "cours": 17.82
+    },
+    {
+     "ticker": "ETON",
+     "score": 98.6,
+     "cours": 70.53
+    },
+    {
+     "ticker": "TBI",
+     "score": 98.4,
+     "cours": 12.31
+    }
+   ]
+  }
+ },
+ {
+  "date": "2026-12-22",
+  "top": {
+   "FR": [
+    {
+     "ticker": "VU.PA",
+     "score": 97.2,
+     "cours": 163.7
+    },
+    {
+     "ticker": "QDT.PA",
+     "score": 94.5,
+     "cours": 15.96
+    },
+    {
+     "ticker": "SCR.PA",
+     "score": 93.5,
+     "cours": 38.3
+    },
+    {
+     "ticker": "PLNW.PA",
+     "score": 91.1,
+     "cours": 26.7
+    },
+    {
+     "ticker": "RUI.PA",
+     "score": 91.1,
+     "cours": 36.74
+    }
+   ],
+   "EU": [
+    {
+     "ticker": "GXI.DE",
+     "score": 98.3,
+     "cours": 37.5
+    },
+    {
+     "ticker": "VITR.ST",
+     "score": 98.2,
+     "cours": 130.5
+    },
+    {
+     "ticker": "WWIB.OL",
+     "score": 97.0,
+     "cours": 940.0
+    },
+    {
+     "ticker": "BFSA.DE",
+     "score": 96.4,
+     "cours": 41.05
+    },
+    {
+     "ticker": "ONT.L",
+     "score": 95.1,
+     "cours": 229.8
+    }
+   ],
+   "US": [
+    {
+     "ticker": "CDNA",
+     "score": 99.8,
+     "cours": 92.885
+    },
+    {
+     "ticker": "CRCT",
+     "score": 99.8,
+     "cours": 10.37
+    },
+    {
+     "ticker": "ARDT",
+     "score": 99.4,
+     "cours": 17.82
+    },
+    {
+     "ticker": "ETON",
+     "score": 98.6,
+     "cours": 70.53
+    },
+    {
+     "ticker": "TBI",
+     "score": 98.4,
+     "cours": 12.31
+    }
+   ]
+  }
+ },
+ {
+  "date": "2026-12-23",
+  "top": {
+   "FR": [
+    {
+     "ticker": "VU.PA",
+     "score": 97.1,
+     "cours": 162.7
+    },
+    {
+     "ticker": "QDT.PA",
+     "score": 94.8,
+     "cours": 16.0
+    },
+    {
+     "ticker": "SOP.PA",
+     "score": 93.7,
+     "cours": 200.6
+    },
+    {
+     "ticker": "RF.PA",
+     "score": 91.1,
+     "cours": 53.2
+    },
+    {
+     "ticker": "RUI.PA",
+     "score": 90.6,
+     "cours": 36.86
+    }
+   ],
+   "EU": [
+    {
+     "ticker": "BFSA.DE",
+     "score": 96.1,
+     "cours": 40.5
+    },
+    {
+     "ticker": "INRN.SW",
+     "score": 95.6,
+     "cours": 1688.0
+    },
+    {
+     "ticker": "SVOL-B.ST",
+     "score": 95.3,
+     "cours": 69.1
+    },
+    {
+     "ticker": "ONT.L",
+     "score": 95.1,
+     "cours": 227.0
+    },
+    {
+     "ticker": "YSN.DE",
+     "score": 94.7,
+     "cours": 288.5
+    }
+   ],
+   "US": [
+    {
+     "ticker": "CDNA",
+     "score": 99.8,
+     "cours": 86.16
+    },
+    {
+     "ticker": "ARDT",
+     "score": 99.4,
+     "cours": 17.77
+    },
+    {
+     "ticker": "MGNI",
+     "score": 98.6,
+     "cours": 32.05
+    },
+    {
+     "ticker": "ETON",
+     "score": 98.4,
+     "cours": 68.86
+    },
+    {
+     "ticker": "PLX",
+     "score": 98.2,
+     "cours": 3.58
+    }
+   ]
+  }
+ },
+ {
+  "date": "2026-12-24",
+  "top": {
+   "FR": [
+    {
+     "ticker": "VU.PA",
+     "score": 97.2,
+     "cours": 163.7
+    },
+    {
+     "ticker": "QDT.PA",
+     "score": 94.9,
+     "cours": 16.36
+    },
+    {
+     "ticker": "SOP.PA",
+     "score": 93.4,
+     "cours": 202.6
+    },
+    {
+     "ticker": "SWP.PA",
+     "score": 91.6,
+     "cours": 42.35
+    },
+    {
+     "ticker": "PLNW.PA",
+     "score": 87.3,
+     "cours": 26.25
+    }
+   ],
+   "EU": [
+    {
+     "ticker": "BFG.MI",
+     "score": 97.1,
+     "cours": 8.9
+    },
+    {
+     "ticker": "SUN.SW",
+     "score": 96.5,
+     "cours": 185.8
+    },
+    {
+     "ticker": "DOFG.OL",
+     "score": 95.8,
+     "cours": 150.1
+    },
+    {
+     "ticker": "FRAMERY.HE",
+     "score": 95.8,
+     "cours": 8.48
+    },
+    {
+     "ticker": "BFSA.DE",
+     "score": 95.0,
+     "cours": 40.65
+    }
+   ],
+   "US": [
+    {
+     "ticker": "DCBO",
+     "score": 99.8,
+     "cours": 38.74
+    },
+    {
+     "ticker": "CLMB",
+     "score": 99.4,
+     "cours": 47.35
+    },
+    {
+     "ticker": "ETON",
+     "score": 97.9,
+     "cours": 69.28
+    },
+    {
+     "ticker": "IA",
+     "score": 97.5,
+     "cours": 24.79
+    },
+    {
+     "ticker": "RHLD",
+     "score": 97.5,
+     "cours": 179.74
+    }
+   ]
+  }
+ }
+]
